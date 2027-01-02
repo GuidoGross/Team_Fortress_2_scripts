@@ -37,8 +37,8 @@ A collection of advanced configuration scripts and automation for Team Fortress 
 
 **Quick utility usage and advanced mobility tools:**
 
-- **Quick melee attack / Holster speed penalty bypass script:** quick melee attack / holster speed penalty bypass script based on tap and hold logic that, when tapped, instantly performs the melee attack and returns to the previous weapon, and when held, toggles the holster speed penalty bypass mode.
-- **Quick banner script:** toggleable quick banner usage that automatically returns to the quick melee behavior after a single use.
+- **Quick melee / Quick Banner script:** tap the `=` key for a quick melee attack or hold it to use the banner; the script automatically returns to the previous weapon.
+- **Holster speed penalty bypass mode:** toggled by pressing `Shift`.
 - **Rocket jump script:** automated rocket jumping script with integrated current slot tracking (instant if slot Nº 1 is active, delayed if other slot is active).
 
 ### **Pyro scripts (pyro.cfg)**
@@ -77,8 +77,8 @@ A collection of advanced configuration scripts and automation for Team Fortress 
 **Tools for improved team support and battlefield awareness:**
 
 - **Quick Crusader's Crossbow heal script:** fast-switch healing script that fires the Crusader's Crossbow and immediately returns to the previous weapon.
-- **Radar script:** single use high autocall threshold based radar pulse to locate nearby teammates.
-- **ÜberCharge ready alert script:** toggleable team notification for ÜberCharge readiness that automatically returns to the radar behavior after a single use.
+- **Radar script:** hold the `=` key to temporarily enable the high autocall threshold and locate nearby teammates; when released, the default threshold is restored only after a minimum of 250 `wait` units from activation.
+- **ÜberCharge ready alert script:** tap the `=` key to notify the team that ÜberCharge is ready and play the corresponding voice command.
 
 ### **Sniper scripts (sniper.cfg)**
 
